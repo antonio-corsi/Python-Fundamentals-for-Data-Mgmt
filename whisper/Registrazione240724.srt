@@ -1,0 +1,8 @@
+1
+00:00:00,840 --> 00:00:22,960
+Questo è un file audio di prova, contiene un testo, questo semplice dettato che sto facendo in questo momento, l'argomento non è importante, è un mero esempio delle potenzialità di trascrizione di un file audio in testo, fattibile con vari strumenti.
+
+2
+00:00:22,960 --> 00:00:36,040
+Questo file mp3 lo sto creando con un registratore vocale, con il registratore vocale di Windows, ma ovviamente si potrebbe utilizzare un'infinità di altri strumenti.
+
